@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/LookForExcuses/synapse-cosmos/releases/latest"><img src="https://img.shields.io/badge/release-v0.1.0-F59E0B?style=flat-square&labelColor=0D1117" alt="Release v0.1.0"></a>
+  <a href="https://github.com/LookForExcuses/synapse-cosmos/releases"><img src="https://img.shields.io/github/downloads/LookForExcuses/synapse-cosmos/total?style=flat-square&label=downloads&color=34D399&labelColor=0D1117" alt="GitHub Downloads"></a>
   <img src="https://img.shields.io/badge/Three.js-WebGL2-94A3B8?style=flat-square&labelColor=0D1117" alt="Three.js WebGL2">
   <img src="https://img.shields.io/badge/Obsidian-Plugin_%2B_Theme-7C3AED?style=flat-square&labelColor=0D1117" alt="Obsidian Plugin & Theme">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-64748B?style=flat-square&labelColor=0D1117" alt="MIT License"></a>
