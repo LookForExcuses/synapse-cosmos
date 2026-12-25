@@ -1,0 +1,10 @@
+{
+  "id": "synapse-cosmos",
+  "name": "SYNAPSE Cosmos",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "3D Planetary Knowledge Graph, Agents Orbit Hub, and Bento Flow Dashboard for Obsidian & LLM Wiki vaults.",
+  "author": "SYNAPSE // AI & Web3",
+  "authorUrl": "https://t.me/aidevsecopsbot",
+  "isDesktopOnly": false
+}

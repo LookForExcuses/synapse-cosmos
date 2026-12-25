@@ -1,0 +1,33 @@
+{
+  "name": "synapse-cosmos",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Open-source Planetary 3D Knowledge Graph, Agents Orbit Hub, Bento Flow Dashboard, and Obsidian Theme + Agent-Ready LLM Wiki Kit.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:web && npm run build:plugin",
+    "build:web": "vite build",
+    "build:plugin": "node scripts/build-plugin.mjs",
+    "test": "vitest run",
+    "export-vault": "node scripts/export-vault.mjs",
+    "install-vault": "node scripts/install-to-vault.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.176.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/three": "^0.176.0",
+    "@vitejs/plugin-react": "^4.5.2",
+    "esbuild": "^0.25.5",
+    "obsidian": "^1.8.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}

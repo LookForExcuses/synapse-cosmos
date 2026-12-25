@@ -1,0 +1,146 @@
+/* SYNAPSE Cosmos — Architectural Linen Atelier (Light) + Obsidian Dark Theme */
+
+.theme-light {
+  --color-base-00: #faf7f1;
+  --color-base-05: #f5f0e6;
+  --color-base-10: #f1ebe0;
+  --color-base-20: #eae3d5;
+  --color-base-25: #e1d8c7;
+  --color-base-30: #d5cbb8;
+  --color-base-35: #c5baa5;
+  --color-base-40: #a59b89;
+  --color-base-50: #787166;
+  --color-base-60: #635d54;
+  --color-base-70: #46413a;
+  --color-base-100: #171614;
+
+  --background-primary: #f1ebe0;
+  --background-primary-alt: #eae3d5;
+  --background-secondary: #faf7f1;
+  --background-secondary-alt: #efe8da;
+  --background-modifier-border: rgba(23, 22, 20, 0.12);
+  --background-modifier-border-hover: rgba(23, 22, 20, 0.22);
+  --background-modifier-hover: rgba(212, 77, 39, 0.08);
+  --background-modifier-active-hover: rgba(212, 77, 39, 0.13);
+
+  --ribbon-background: #eae3d5;
+  --ribbon-background-collapsed: #eae3d5;
+  --titlebar-background: #eae3d5;
+  --titlebar-background-focused: #eae3d5;
+  --tab-container-background: #eae3d5;
+  --tab-background-active: #faf7f1;
+  --tab-text-color-focused-active-current: #171614;
+
+  --interactive-normal: #faf7f1;
+  --interactive-hover: #efe8da;
+  --interactive-accent: #d44d27;
+  --interactive-accent-hsl: 13, 69%, 49%;
+  --interactive-accent-hover: #b83d1b;
+
+  --text-normal: #171614;
+  --text-muted: #635d54;
+  --text-faint: #8c857a;
+  --text-accent: #d44d27;
+  --text-accent-hover: #b83d1b;
+  --text-on-accent: #faf7f1;
+
+  --tag-background: rgba(212, 77, 39, 0.09);
+  --tag-color: #b83d1b;
+  --code-background: #eae3d5;
+  --blockquote-border-color: #d44d27;
+
+  --graph-line: rgba(23, 22, 20, 0.22);
+  --graph-node: #635d54;
+  --graph-node-focused: #d44d27;
+  --graph-node-unresolved: #a59b89;
+
+  --font-interface: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-text: 'Newsreader', Georgia, serif;
+  --font-monospace: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.theme-dark {
+  --color-base-00: #06070b;
+  --color-base-05: #0b0e14;
+  --color-base-10: #0d1017;
+  --color-base-20: #121722;
+  --color-base-25: #1a202c;
+  --color-base-30: #262f40;
+  --color-base-100: #f1f5f9;
+
+  --background-primary: #06070b;
+  --background-primary-alt: #0b0e14;
+  --background-secondary: #0d1017;
+  --background-secondary-alt: #121722;
+  --ribbon-background: #090c12;
+  --titlebar-background: #090c12;
+  --titlebar-background-focused: #090c12;
+  --tab-container-background: #090c12;
+  --tab-background-active: #0d1017;
+  --background-modifier-border: rgba(148, 163, 184, 0.14);
+  --background-modifier-hover: rgba(245, 158, 11, 0.08);
+  --interactive-accent: #f59e0b;
+  --interactive-accent-hover: #fb923c;
+  --text-normal: #e2e8f0;
+  --text-muted: #94a3b8;
+  --text-faint: #64748b;
+  --text-accent: #f59e0b;
+  --text-accent-hover: #fbbf24;
+  --tag-background: rgba(245, 158, 11, 0.12);
+  --tag-color: #fbbf24;
+  --code-background: #0b0f17;
+  --blockquote-border-color: #f59e0b;
+  --font-interface: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-text: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-monospace: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.workspace-tab-header.is-active {
+  border-bottom: 1.5px solid var(--interactive-accent);
+}
+
+.theme-dark .workspace-tab-header.is-active {
+  box-shadow: inset 0 -10px 16px -14px var(--interactive-accent);
+}
+
+.cm-hmd-internal-link,
+.internal-link {
+  color: var(--interactive-accent) !important;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(212, 77, 39, 0.42);
+}
+
+.cm-hmd-internal-link:hover,
+.internal-link:hover {
+  border-bottom-style: solid;
+}
+
+.markdown-preview-view h1,
+.cm-header-1,
+.markdown-preview-view h2,
+.cm-header-2 {
+  font-family: var(--font-text);
+  letter-spacing: -0.025em;
+  color: var(--text-normal);
+}
+
+.metadata-container {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  background: var(--background-secondary);
+}
+
+.view-content.synapse-cosmos-host button,
+.synapse-cosmos-host button {
+  -webkit-app-region: no-drag;
+}
+
+.view-content.synapse-cosmos-host,
+.synapse-cosmos-host {
+  position: relative !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 100% !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
